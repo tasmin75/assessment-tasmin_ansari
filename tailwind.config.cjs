@@ -10,7 +10,12 @@ module.exports = {
     },
     extend: {
       colors: {
-        // add custom colors (outside of tailwind)
+        heading: "#005555",
+        headerText: "#002B2B",
+        bodyText: "#444444",
+        cta: "#005555",
+        ctaText: "#FFFFFF",
+        divider: "#CCCCCC",
       },
       spacing: {
         // add custom spacings (outside of tailwind)
